@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 460" role="img" aria-label="Botella ilustrada de vino blend">
+  <defs>
+    <linearGradient id="glass" x1="0" x2="1"><stop stop-color="#13271f"/><stop offset=".25" stop-color="#385041"/><stop offset=".5" stop-color="#1f3b2d"/><stop offset="1" stop-color="#10271e"/></linearGradient>
+    <linearGradient id="foil" x1="0" x2="1"><stop stop-color="#ab864e"/><stop offset=".45" stop-color="#e0c184"/><stop offset="1" stop-color="#937140"/></linearGradient>
+  </defs>
+  <ellipse cx="90" cy="444" rx="44" ry="7" fill="#302c26" opacity=".16"/>
+  <path d="M73 24h34v38c0 19 5 29 20 41 19 15 27 30 27 53v250c0 19-9 29-26 29H52c-17 0-26-10-26-29V156c0-23 8-38 27-53 15-12 20-22 20-41z" fill="url(#glass)" stroke="#10251c" stroke-width="2"/>
+  <path d="M47 165c1-21 9-32 25-45M48 190v202" fill="none" stroke="#91a194" stroke-width="4" opacity=".18"/>
+  <path d="M74 19h32v49H74z" fill="url(#foil)"/>
+  <path d="M72 30h36M72 56h36" stroke="#f5e8c9" stroke-width="2" opacity=".6"/>
+  <path d="M33 203h114v150H33z" fill="#e7dfca"/>
+  <path d="M33 203h114v17H33z" fill="#4f6046"/>
+  <path d="M61 247h58v47H61z" fill="none" stroke="#9c8052" stroke-width="1.4"/>
+  <text x="90" y="268" text-anchor="middle" fill="#42392a" font-family="Georgia,serif" font-size="12" letter-spacing="3">13 CLES</text>
+  <text x="90" y="285" text-anchor="middle" fill="#5c5242" font-family="Arial,sans-serif" font-size="5" letter-spacing="1.5">BLEND ÍCONO</text>
+  <text x="90" y="325" text-anchor="middle" fill="#433a2e" font-family="Georgia,serif" font-size="10" letter-spacing="2">MENDOZA</text>
+  <text x="90" y="340" text-anchor="middle" fill="#766c60" font-family="Arial,sans-serif" font-size="5" letter-spacing="1">ARGENTINA · 750 ML</text>
+</svg>

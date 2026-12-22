@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 460" role="img" aria-label="Botella ilustrada de vino blanco">
+  <defs>
+    <linearGradient id="glass" x1="0" x2="1"><stop stop-color="#58684d"/><stop offset=".22" stop-color="#a4a77a"/><stop offset=".5" stop-color="#777f5c"/><stop offset="1" stop-color="#465641"/></linearGradient>
+    <linearGradient id="foil" x1="0" x2="1"><stop stop-color="#9b783b"/><stop offset=".5" stop-color="#d5ba78"/><stop offset="1" stop-color="#80632f"/></linearGradient>
+  </defs>
+  <ellipse cx="90" cy="444" rx="44" ry="7" fill="#302c26" opacity=".16"/>
+  <path d="M73 24h34v38c0 19 5 29 20 41 19 15 27 30 27 53v250c0 19-9 29-26 29H52c-17 0-26-10-26-29V156c0-23 8-38 27-53 15-12 20-22 20-41z" fill="url(#glass)" stroke="#46513b" stroke-width="2"/>
+  <path d="M47 165c2-23 10-34 25-45M48 191v202" fill="none" stroke="#e1ddba" stroke-width="4" opacity=".24"/>
+  <path d="M74 19h32v49H74z" fill="url(#foil)"/>
+  <path d="M72 30h36M72 56h36" stroke="#f4e8c8" stroke-width="2" opacity=".6"/>
+  <path d="M33 203h114v150H33z" fill="#eee9d9"/>
+  <path d="M33 203h114v17H33z" fill="#9f9d70"/>
+  <circle cx="90" cy="270" r="27" fill="#ded6b5" stroke="#958b60" stroke-width="1.3"/>
+  <path d="M78 269c4-10 8-15 12-15s8 5 12 15c-4 10-8 15-12 15s-8-5-12-15z" fill="#8a935f"/>
+  <text x="90" y="323" text-anchor="middle" fill="#4b483a" font-family="Georgia,serif" font-size="12" letter-spacing="2">CHARDONNAY</text>
+  <text x="90" y="340" text-anchor="middle" fill="#766c60" font-family="Arial,sans-serif" font-size="5" letter-spacing="1.5">13 CLES · MENDOZA</text>
+</svg>

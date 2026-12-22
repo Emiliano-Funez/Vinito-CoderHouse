@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 460" role="img" aria-label="Botella ilustrada de Tannat">
+  <defs>
+    <linearGradient id="glass" x1="0" x2="1"><stop stop-color="#15241d"/><stop offset=".24" stop-color="#344638"/><stop offset=".52" stop-color="#182d23"/><stop offset="1" stop-color="#0c2019"/></linearGradient>
+    <linearGradient id="foil" x1="0" x2="1"><stop stop-color="#47364b"/><stop offset=".5" stop-color="#826882"/><stop offset="1" stop-color="#38283d"/></linearGradient>
+  </defs>
+  <ellipse cx="90" cy="444" rx="44" ry="7" fill="#302c26" opacity=".16"/>
+  <path d="M73 24h34v38c0 19 5 29 20 41 19 15 27 30 27 53v250c0 19-9 29-26 29H52c-17 0-26-10-26-29V156c0-23 8-38 27-53 15-12 20-22 20-41z" fill="url(#glass)" stroke="#12221a" stroke-width="2"/>
+  <path d="M47 165c2-23 10-34 25-45M48 191v202" fill="none" stroke="#8f9e8d" stroke-width="4" opacity=".18"/>
+  <path d="M74 19h32v49H74z" fill="url(#foil)"/>
+  <path d="M72 30h36M72 56h36" stroke="#e4d8cc" stroke-width="2" opacity=".6"/>
+  <path d="M33 203h114v150H33z" fill="#e8e1d9"/>
+  <path d="M33 203h114v17H33z" fill="#645568"/>
+  <circle cx="90" cy="271" r="27" fill="#d9c9ba"/>
+  <path d="M90 250l17 21-17 21-17-21z" fill="#6c3340"/>
+  <text x="90" y="324" text-anchor="middle" fill="#413933" font-family="Georgia,serif" font-size="12" letter-spacing="3">59 N</text>
+  <text x="90" y="340" text-anchor="middle" fill="#766c60" font-family="Arial,sans-serif" font-size="6" letter-spacing="1.5">TANNAT · MENDOZA</text>
+</svg>

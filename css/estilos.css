@@ -1,0 +1,159 @@
+:root {
+  --vino: #702538;
+  --vino-oscuro: #421724;
+  --fondo: #faf8f5;
+  --linea: #ddd8d2;
+  --texto-suave: #69655f;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fondo); color: #292724; font-family: Arial, sans-serif; font-size: 14px; line-height: 1.5; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+[hidden] { display: none !important; }
+.oculto-visualmente { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
+
+.barra-anuncios { padding: 7px 12px; background: var(--vino-oscuro); color: white; text-align: center; font-size: 12px; }
+.encabezado-sitio { min-height: 64px; padding: 10px max(calc((100% - 1040px) / 2), 20px); display: flex; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid var(--linea); background: white; }
+.marca { color: var(--vino); font-family: Georgia, serif; font-size: 30px; font-weight: bold; }
+.marca span { font: 10px Arial, sans-serif; vertical-align: top; }
+.navegacion-principal { display: flex; gap: 22px; color: var(--texto-suave); font-size: 13px; }
+.navegacion-principal a:hover { color: var(--vino); }
+.boton-carrito { padding: 7px 10px; display: flex; align-items: center; gap: 9px; border: 1px solid var(--linea); background: white; }
+.contador-carrito { min-width: 23px; height: 23px; padding: 0 5px; display: grid; place-items: center; border-radius: 50%; background: var(--vino); color: white; font-size: 12px; }
+
+main { width: min(1040px, calc(100% - 40px)); margin: 0 auto; }
+.portada { min-height: 265px; padding: 40px 0; display: flex; align-items: center; justify-content: space-between; gap: 25px; border-bottom: 1px solid var(--linea); }
+.texto-portada { max-width: 540px; }
+.etiqueta-seccion { margin: 0 0 7px; color: var(--vino); font-size: 12px; font-weight: bold; }
+h1, h2, h3 { font-family: Georgia, serif; }
+h1 { margin: 0 0 12px; font-size: clamp(34px, 5vw, 48px); line-height: 1.1; }
+h1 em { color: var(--vino); }
+.descripcion-portada { max-width: 480px; margin: 0 0 17px; color: var(--texto-suave); }
+.boton { min-height: 39px; padding: 8px 14px; display: inline-flex; align-items: center; justify-content: center; gap: 12px; border: 1px solid var(--vino); background: var(--vino); color: white; }
+.boton:hover { background: var(--vino-oscuro); }
+.ilustracion-portada { width: 160px; height: 190px; display: grid; place-items: center; background: #f0ebe5; }
+.botella-portada { height: 160px; max-width: 110px; }
+.sol-portada, .vinedo-portada, .sello-portada, .pie-ilustracion, .nota-lateral, .nota-portada { display: none; }
+
+.seccion-catalogo { padding: 36px 0 48px; }
+.titulo-seccion { margin-bottom: 20px; display: flex; align-items: end; justify-content: space-between; gap: 20px; }
+.titulo-seccion .etiqueta-seccion { margin-bottom: 3px; }
+h2 { margin: 0; font-size: 29px; }
+.nota-seccion { margin: 0; color: var(--texto-suave); font-size: 12px; text-align: right; }
+.herramientas-catalogo { padding: 10px 0; display: flex; align-items: center; justify-content: space-between; gap: 15px; border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); }
+.filtro-categorias { display: flex; gap: 6px; }
+.boton-filtro { padding: 6px 10px; border: 1px solid var(--linea); background: white; }
+.boton-filtro.seleccionado, .boton-filtro:hover { border-color: var(--vino); background: var(--vino); color: white; }
+.caja-busqueda { min-width: 220px; padding: 0 8px; display: flex; align-items: center; gap: 5px; border: 1px solid var(--linea); background: white; }
+.icono-busqueda { font-size: 19px; }
+.caja-busqueda input { width: 100%; min-height: 34px; border: 0; outline: 0; }
+.estado-catalogo { min-height: 17px; margin: 10px 0; color: var(--texto-suave); font-size: 12px; }
+.rejilla-productos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.tarjeta-producto { padding: 10px; border: 1px solid var(--linea); background: white; }
+.imagen-producto { height: 175px; position: relative; display: grid; place-items: center; background: #f1eee9; }
+.botella-producto { height: 145px; max-width: 85%; }
+.etiqueta-producto { position: absolute; top: 7px; left: 7px; padding: 2px 6px; background: white; color: var(--vino); font-size: 11px; }
+.datos-producto { padding: 10px 1px 0; }
+.bodega-producto { margin: 0 0 3px; color: var(--texto-suave); font-size: 11px; }
+.fila-nombre-producto { display: flex; align-items: baseline; justify-content: space-between; gap: 7px; }
+.nombre-producto { margin: 0; font-size: 17px; }
+.precio-producto { color: var(--vino); font-size: 13px; font-weight: bold; white-space: nowrap; }
+.cepa-producto { min-height: 18px; margin: 4px 0; color: var(--texto-suave); font-size: 12px; }
+.descripcion-producto { min-height: 39px; margin: 5px 0 10px; color: #55514c; font-size: 12px; }
+.boton-agregar { width: 100%; min-height: 34px; padding: 5px 9px; display: flex; align-items: center; justify-content: space-between; border: 1px solid var(--vino); background: white; color: var(--vino); }
+.boton-agregar:hover { background: #f6edf0; }
+.boton-agregar span { font-size: 18px; }
+.estado-carga { min-height: 150px; display: flex; align-items: center; justify-content: center; gap: 9px; color: var(--texto-suave); }
+.indicador-carga { width: 16px; height: 16px; border: 2px solid var(--linea); border-top-color: var(--vino); border-radius: 50%; animation: girar .8s linear infinite; }
+@keyframes girar { to { transform: rotate(360deg); } }
+.estado-error, .sin-resultados { padding: 28px 12px; text-align: center; }
+.boton-texto { padding: 4px 0; border: 0; background: transparent; color: var(--vino); text-decoration: underline; }
+.seccion-experiencia { margin-bottom: 35px; padding: 25px; background: #eee9e3; }
+.marca-experiencia, .datos-experiencia { display: none; }
+.texto-experiencia h2 { font-size: 25px; }
+.texto-experiencia > p:last-child { margin: 10px 0 0; color: var(--texto-suave); }
+.pie-sitio { min-height: 76px; padding: 14px max(calc((100% - 1040px) / 2), 20px); display: flex; align-items: center; gap: 20px; background: var(--vino-oscuro); color: white; }
+.marca-pie { color: white; font-size: 25px; }
+.pie-sitio p, .pie-sitio > span { margin: 0; color: #eee0db; font-size: 12px; }
+.pie-sitio > span { margin-left: auto; }
+.pie-sitio small { color: #e0c8bf; font-size: 10px; }
+
+.fondo-panel { position: fixed; z-index: 10; inset: 0; background: #0007; }
+.panel-carrito { position: fixed; z-index: 11; top: 0; right: 0; bottom: 0; width: min(420px, 100%); display: flex; flex-direction: column; border-left: 1px solid var(--linea); background: white; transform: translateX(105%); transition: transform .2s ease; }
+.panel-carrito.abierto { transform: translateX(0); }
+.encabezado-panel { min-height: 76px; padding: 13px 18px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--linea); }
+.encabezado-panel .etiqueta-seccion { margin-bottom: 0; }
+.encabezado-panel h2 { font-size: 25px; }
+.boton-icono { width: 34px; height: 34px; border: 1px solid var(--linea); border-radius: 50%; background: white; font-size: 22px; }
+.contenido-panel { flex: 1; overflow: auto; padding: 12px 18px 24px; }
+.articulo-carrito { padding: 11px 0; display: grid; grid-template-columns: 48px 1fr auto; align-items: center; gap: 10px; border-bottom: 1px solid var(--linea); }
+.imagen-articulo-carrito { width: 46px; height: 62px; display: grid; place-items: center; background: #f1eee9; }
+.imagen-articulo-carrito img { height: 55px; max-width: 40px; }
+.bodega-articulo-carrito { margin: 0; color: var(--texto-suave); font-size: 10px; }
+.nombre-articulo-carrito { margin: 1px 0; font-size: 15px; }
+.precio-articulo-carrito, .total-articulo-carrito { color: var(--vino); font-size: 12px; }
+.cantidad-articulo-carrito { margin-top: 4px; display: flex; align-items: center; gap: 7px; }
+.boton-cantidad { width: 22px; height: 22px; border: 1px solid var(--linea); background: white; }
+.cantidad-articulo-carrito span { min-width: 12px; text-align: center; }
+.quitar-articulo { border: 0; background: transparent; color: var(--texto-suave); font-size: 11px; text-decoration: underline; }
+.carrito-vacio { padding: 42px 10px; text-align: center; }
+.vaso-vacio { color: var(--vino); font-size: 24px; }
+.carrito-vacio h3, .formulario-compra h3, .confirmacion-compra h3 { margin: 7px 0; font-size: 22px; }
+.carrito-vacio p, .introduccion-formulario { color: var(--texto-suave); font-size: 13px; }
+.resumen-carrito { padding-top: 14px; }
+.fila-resumen, .total-compra { padding: 6px 0; display: flex; justify-content: space-between; font-size: 13px; }
+.total-resumen { margin-top: 6px; padding-top: 10px; border-top: 1px solid var(--linea); font-size: 15px; }
+.total-resumen strong, .total-compra strong { color: var(--vino); }
+.boton-compra { width: 100%; margin-top: 12px; }
+.vaciar-carrito { width: 100%; margin-top: 6px; }
+.formulario-compra { padding-top: 6px; }
+.boton-volver { margin-bottom: 15px; }
+.formulario-compra .etiqueta-seccion { margin-bottom: 3px; }
+.etiqueta-campo { margin: 10px 0 4px; display: block; font-size: 12px; font-weight: bold; }
+.campo-formulario { width: 100%; min-height: 36px; padding: 6px 8px; border: 1px solid var(--linea); background: white; }
+.campo-formulario:focus { outline: 1px solid var(--vino); }
+.total-compra { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--linea); }
+.nota-formulario { color: var(--texto-suave); font-size: 11px; text-align: center; }
+.confirmacion-compra { padding: 35px 5px; text-align: center; }
+.sello-confirmacion { width: 45px; height: 45px; margin: 0 auto 12px; display: grid; place-items: center; border: 1px solid var(--vino); border-radius: 50%; color: var(--vino); font-size: 22px; }
+.confirmacion-compra > p:not(.etiqueta-seccion) { color: var(--texto-suave); font-size: 13px; }
+.resumen-confirmacion { margin: 18px 0; padding: 12px; background: #f0ebe5; font-size: 12px; line-height: 1.7; }
+.resumen-confirmacion strong { color: var(--vino); }
+
+@media (max-width: 760px) {
+  .rejilla-productos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .encabezado-sitio { padding-right: 16px; padding-left: 16px; }
+  main { width: calc(100% - 32px); }
+  .seccion-experiencia { padding: 20px; }
+  .pie-sitio { padding-right: 16px; padding-left: 16px; flex-wrap: wrap; gap: 10px 16px; }
+  .pie-sitio > span { margin-left: 0; }
+  .pie-sitio small { width: 100%; }
+}
+
+@media (max-width: 480px) {
+  .barra-anuncios { font-size: 11px; }
+  .navegacion-principal { display: none; }
+  .encabezado-sitio { min-height: 58px; }
+  .portada { min-height: 220px; padding: 28px 0; }
+  .ilustracion-portada { width: 100px; height: 135px; }
+  .botella-portada { height: 115px; }
+  h1 { font-size: 35px; }
+  .descripcion-portada { font-size: 13px; }
+  .titulo-seccion { align-items: flex-start; flex-direction: column; gap: 6px; }
+  .titulo-seccion h2 { font-size: 25px; }
+  .nota-seccion { text-align: left; }
+  .herramientas-catalogo { align-items: stretch; flex-direction: column; }
+  .filtro-categorias { flex-wrap: wrap; }
+  .caja-busqueda { width: 100%; }
+  .rejilla-productos { gap: 10px; }
+  .tarjeta-producto { padding: 7px; }
+  .imagen-producto { height: 145px; }
+  .botella-producto { height: 120px; }
+  .fila-nombre-producto { align-items: flex-start; flex-direction: column; gap: 2px; }
+  .descripcion-producto { min-height: 54px; font-size: 11px; }
+  .texto-experiencia h2 { font-size: 22px; }
+}
+
+

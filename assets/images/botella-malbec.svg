@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 460" role="img" aria-label="Botella ilustrada de vino tinto">
+  <defs>
+    <linearGradient id="glass" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#10251e"/><stop offset=".18" stop-color="#234739"/><stop offset=".45" stop-color="#12382b"/><stop offset=".76" stop-color="#0d2b22"/><stop offset="1" stop-color="#091e19"/></linearGradient>
+    <linearGradient id="foil" x1="0" x2="1"><stop stop-color="#8d3747"/><stop offset=".46" stop-color="#c57472"/><stop offset="1" stop-color="#6d2030"/></linearGradient>
+  </defs>
+  <ellipse cx="90" cy="444" rx="44" ry="7" fill="#302c26" opacity=".16"/>
+  <path d="M73 24h34v38c0 19 5 29 20 41 19 15 27 30 27 53v250c0 19-9 29-26 29H52c-17 0-26-10-26-29V156c0-23 8-38 27-53 15-12 20-22 20-41z" fill="url(#glass)" stroke="#12261f" stroke-width="2"/>
+  <path d="M45 167c0-26 11-35 27-48M49 191v205" fill="none" stroke="#789283" stroke-width="4" opacity=".18"/>
+  <path d="M74 19h32v49H74z" fill="url(#foil)"/>
+  <path d="M72 29h36M72 56h36" stroke="#edc9aa" stroke-width="2" opacity=".6"/>
+  <path d="M33 203h114v150H33z" fill="#eadfca"/>
+  <path d="M33 203h114v17H33z" fill="#822b3b"/>
+  <circle cx="90" cy="274" r="30" fill="#f4ebdd" stroke="#b59b7f" stroke-width="1.5"/>
+  <path d="M90 252c-7 11-13 18-13 26a13 13 0 0 0 26 0c0-8-6-15-13-26z" fill="#76263a"/>
+  <text x="90" y="323" text-anchor="middle" fill="#352e28" font-family="Georgia,serif" font-size="12" letter-spacing="2">MALBEC</text>
+  <text x="90" y="340" text-anchor="middle" fill="#766c60" font-family="Arial,sans-serif" font-size="5" letter-spacing="1.5">VALLE DE UCO · MENDOZA</text>
+</svg>

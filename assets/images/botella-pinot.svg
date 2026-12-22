@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 460" role="img" aria-label="Botella ilustrada de Pinot Noir">
+  <defs>
+    <linearGradient id="glass" x1="0" x2="1"><stop stop-color="#26302a"/><stop offset=".23" stop-color="#536451"/><stop offset=".5" stop-color="#354637"/><stop offset="1" stop-color="#1c2922"/></linearGradient>
+    <linearGradient id="foil" x1="0" x2="1"><stop stop-color="#875c62"/><stop offset=".5" stop-color="#c18f8f"/><stop offset="1" stop-color="#71454c"/></linearGradient>
+  </defs>
+  <ellipse cx="90" cy="444" rx="44" ry="7" fill="#302c26" opacity=".16"/>
+  <path d="M73 24h34v38c0 19 5 29 20 41 19 15 27 30 27 53v250c0 19-9 29-26 29H52c-17 0-26-10-26-29V156c0-23 8-38 27-53 15-12 20-22 20-41z" fill="url(#glass)" stroke="#202a22" stroke-width="2"/>
+  <path d="M47 165c2-22 10-33 25-45M48 191v202" fill="none" stroke="#a8b09b" stroke-width="4" opacity=".18"/>
+  <path d="M74 19h32v49H74z" fill="url(#foil)"/>
+  <path d="M72 30h36M72 56h36" stroke="#f0e0d2" stroke-width="2" opacity=".6"/>
+  <path d="M33 203h114v150H33z" fill="#eee5d9"/>
+  <path d="M33 203h114v17H33z" fill="#a85c64"/>
+  <path d="M59 245h62v55H59z" fill="none" stroke="#ba8b78" stroke-width="1.2"/>
+  <text x="90" y="267" text-anchor="middle" fill="#4c3e36" font-family="Georgia,serif" font-size="11" letter-spacing="2">4000</text>
+  <text x="90" y="284" text-anchor="middle" fill="#4c3e36" font-family="Georgia,serif" font-size="9" letter-spacing="2">BUDEGUER</text>
+  <text x="90" y="324" text-anchor="middle" fill="#554a40" font-family="Georgia,serif" font-size="10" letter-spacing="2">PINOT NOIR</text>
+  <text x="90" y="340" text-anchor="middle" fill="#766c60" font-family="Arial,sans-serif" font-size="5" letter-spacing="1">VALLE DE UCO · MENDOZA</text>
+</svg>
